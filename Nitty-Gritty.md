@@ -4,7 +4,7 @@ The purpose of this page is to capture the details of how tech256 is setup and r
 
 ### tech256.com
 
-The domain was purchased in April 2015 by [Jay Hayes](@iamvery) via Hover. The site itself is hosted by [Github Pages](https://pages.github.com) with [CloudFlare](https://www.cloudflare.com) in front.
+The domain was purchased in April 2015 by [Jay Hayes](https://github.com/iamvery) via Hover. The site itself is hosted by [Github Pages](https://pages.github.com) with [CloudFlare](https://www.cloudflare.com) in front.
 
 ### tech256.slack.com
 
