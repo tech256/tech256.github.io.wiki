@@ -14,6 +14,15 @@ This is a free [Slack](https://slack.com) team.
 
 Invitations to the Slack team are automated with [an app](https://github.com/tech256/inviter) running on [Heroku](https://heroku.com).
 
+#### Current Integrations
+
+* Slack Real Time Messaging API (r2d8)
+* Giphy (/giphy)
+* GitHub
+* Google Drive
+* Google Hangouts (/hangout)
+* Twitter
+
 ### R2-D8
 
 [R2-D8](https://github.com/tech256/r2d8) is a [Lita](https://www.lita.io) bot for our Slack team. It runs on [Heroku](https://heroku.com).
